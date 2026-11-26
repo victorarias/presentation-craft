@@ -1,6 +1,6 @@
 ---
 name: presentation-craft
-description: Design and build striking technical presentations, live interactive browser decks, and HTML-to-MP4 explainer or launch videos. Use whenever the user asks to create a presentation, slide deck, demo deck, talk visuals, launch video, product walkthrough video, visual explainer, or HyperFrames composition, even if they only mention "making slides", "a demo video", or "explaining a project visually".
+description: Design and build audience-facing technical presentations (live interactive HTML slide decks) and local HTML-to-MP4 demo or launch videos with HyperFrames. Use when the user asks to create a presentation, slide deck, talk visuals, live demo deck, demo or launch video, product walkthrough video, or HyperFrames video composition. Do not use for personal explainers, static HTML reading pages, architecture diagrams, or prose explanations meant to help the user understand a topic rather than present it to an audience.
 ---
 
 # Presentation craft
