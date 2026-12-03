@@ -125,3 +125,26 @@ Before applying any style, rule out default AI slide clichés:
 - Wide outer margins (`120px`–`160px`), generous line spacing, and clean SVG diagrams with `1.8px` rounded strokes.
 - Slow, unhurried crossfades (`0.65s power2.out`) with minimal translation (`10px`–`14px`).
 - Let one short sentence or one concrete quote own an entire frame before revealing supporting evidence.
+
+---
+
+## 6. Cel-Shaded Tactile Studio
+
+**Mood**: Playful, deadpan, tactile studio editorial. Matte ink-outlined 3D characters live on warm sunlit paper, alternating cleanly with authentic light-mode chat threads, real charts, and coral handwritten margin jokes.
+
+**When to use**: Narrative engineering stories (`2–4 min` Three.js editorial videos) where an expressive physical 3D metaphor makes a complex system change intuitive while keeping human artifacts sharp and funny.
+
+**Palette**
+- Studio stage: warm paper `#f2efe9`, elevated card `#fbfaf7`, hairline `#d8d2c6`, primary ink `#15181c`, muted `#5b636e`.
+- Semantic character and ledger accents: warm gold `#f5a623`, coral `#e85d4a` (margin sketches, warnings, accents), cool blue `#0ea5e9` (new system / clean lane), mint `#10b981` (verified pass).
+- Optional single chaos break: deep plum `#1a1033` to warm magenta `#43143a` animated liquid-oil shader with violet `#8b5cf6` and lime `#84cc16` hazards, snapping strictly back to warm paper after a silent freeze.
+
+**Typography**
+- Display headlines and intertitles: bold geometric sans (`Inter` or `Plus Jakarta Sans`, `700`–`800`, tight tracking `-0.03em`) with hand-drawn ink underlines on single key phrases.
+- Verbatim UI artifacts (DMs, monitoring charts): clean system sans + tabular monospace timestamps, rendered on uncluttered warm paper with the 3D scene hidden behind them.
+- Margin commentary: angled handwritten ink (`Bradley Hand` or equivalent) in coral `#e85d4a` paired with self-drawing curved sketch arrows.
+
+**Signature techniques**
+- Frame 3D metaphors on an elevated diorama camera (`~32°`) with crisp cel shading and `#15181c` inverted-hull ink outlines, zero dark-void neon bloom, and zero persistent HUD chrome.
+- Keep workarounds tactile: taped-on paper stickers (`TEMP FIX`, `HACK #3`) plus brief RGB chromatic split and scan-slice glitch bursts before escalating into chaos.
+- Close with a borderless hairline editorial ledger (`01`–`04` color-coded display numerals, hairline rules, generous outer margins) instead of heavy boxed cards.

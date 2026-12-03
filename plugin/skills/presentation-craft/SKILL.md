@@ -1,14 +1,15 @@
 ---
 name: presentation-craft
-description: Design and build audience-facing technical presentations (live interactive HTML slide decks) and local HTML-to-MP4 demo or launch videos with HyperFrames. Use when the user asks to create a presentation, slide deck, talk visuals, live demo deck, demo or launch video, product walkthrough video, or HyperFrames video composition. Do not use for personal explainers, static HTML reading pages, architecture diagrams, or prose explanations meant to help the user understand a topic rather than present it to an audience.
+description: Design and build audience-facing technical presentations (live interactive HTML slide decks) and local 1920x1080 MP4 demo, launch, or story videos with HyperFrames or Three.js. Use when the user asks to create a presentation, slide deck, talk visuals, live demo deck, demo or launch video, product walkthrough video, HyperFrames video, or Three.js motion-graphics explainer video. Do not use for personal explainers, static HTML reading pages, architecture diagrams, or prose explanations meant to help the user understand a topic rather than present it to an audience.
 ---
 
 # Presentation craft
 
-Build presentations and explainer videos that feel authored, memorable, and alive. One shared storytelling and visual craft powers two delivery formats:
+Build presentations and explainer videos that feel authored, memorable, and alive. One shared storytelling and visual craft powers three delivery formats:
 
 - **Live HTML deck**: a single self-contained, offline-ready, keyboard-driven 16:9 browser presentation for live talks and demos.
-- **HyperFrames video**: a deterministic 1920x1080 MP4 video rendered locally from HTML, CSS, GSAP, and Canvas via `npx hyperframes`.
+- **HyperFrames video**: a deterministic 1920x1080 MP4 video rendered locally from HTML, CSS, GSAP, and Canvas via `npx hyperframes` (`60–120s` demos and walkthroughs).
+- **Three.js editorial video**: a deterministic 1920x1080 MP4 video (`2–4 min`) pairing a persistent cel-shaded 3D world with verbatim human artifacts, hand-drawn margin commentary, and frame-stepped Playwright + FFmpeg rendering.
 
 ## 1. Work in three stages (never skip straight to building)
 
@@ -16,7 +17,7 @@ Great presentations come from getting the story and visual hook right before wri
 
 ### Stage 1: Agree the story
 Align on five essentials before proposing visuals:
-1. **Format and budget**: Live HTML deck (`3–5 min`), HyperFrames MP4 video (`60–120s`), or both from one shared story.
+1. **Format and budget**: Live HTML deck (`3–5 min`), HyperFrames MP4 video (`60–120s`), Three.js editorial MP4 video (`2–4 min`), or a paired deck + video from one shared story.
 2. **Audience and one takeaway**: What they already know (skip intro boilerplate they know) and the single shift in thinking you want by the end.
 3. **The four pillars** (in whatever order serves the tension): why this mattered, what you built, the real value it unlocks, and how someone uses it.
 4. **Honest starting state**: Ground the opening in what exists today rather than a strawman before-state. Calibrate claims carefully ("some users", "could use this approach") and gather real code, CLI transcripts, UI screens, or data rows.
@@ -40,9 +41,16 @@ Only after Stages 1 and 2 are aligned, build the deck or video, inspect rendered
 Apply these positive craft principles across every style and format.
 
 ### Lead with tension, transform one persistent world
-- **Open cleanly**: Start with one crisp question (plus a quiet muted subtitle if needed) or a familiar real-world artifact. Let the opening breathe with zero extra diagrams or chrome.
+- **Open cleanly and state the real point on frame one**: Start with one crisp statement of what the viewer is about to learn (plus a quiet subtitle naming the concrete change) or a familiar real-world artifact. Let the opening breathe with zero extra diagrams or chrome.
 - **Keep one continuous stage**: Mutate what is already on screen so the viewer tracks causality effortlessly. When returning to a system later in the story (for example, showing a real failure), bring back the real architecture diagram rather than shrinking it to a generic box.
 - **Reflect real causality in layout**: Position entry/routing nodes at the top, helper services alongside, and downstream components below. Align animation destinations cleanly with their origins so moving pieces travel short, direct paths without tangling.
+
+### Tell stories with contrast, honesty, and comedic timing
+- **Earn the chaos before you show it**: Ground the opening in what actually worked ("mostly fine"), show the approved plan everyone was too busy to build, and pile on honest workarounds or micro-glitches before traffic spikes.
+- **Break the visual pattern once**: Keep most of the story calm, deadpan, and uncluttered so a single surreal escalation (for example, a deadpan `"System status: Normal"` badge over a live race counter) lands with real comedic force.
+- **Use exact silence as a reset**: A hard `1.0–1.5s` completely silent freeze frame after peak chaos resets the room better than louder music. Use soft transitions between chapters and save hard cuts for punchlines.
+- **Annotate authentic artifacts with margin jokes**: Show real prompts, chat threads, or CLI sessions untouched (typos intact), and pair them with animated hand-drawn sketch arrows and short handwritten margin notes poking fun at real phrasing or highlighting human context. Place every gag on the exact beat where it is factually true (for example, an office-walking joke during live production cutover, not while PRs are being drafted).
+- **Close with concrete, reusable takeaways**: Follow verified proof metrics (and a memorable human detail, like another team migrating right through a live swap without noticing) with 3 to 4 actionable habits in a borderless hairline editorial ledger instead of cramped boxed grids.
 
 ### Let visuals breathe with clear text hierarchy
 - **Remove competing chrome**: Put a title on the opening frame only. Drop recurring slide headers, eyebrows, card subtext (if a card says `Schema Rules` and `61`, cut the paragraph below it), decorative "up next" footers, and generic labels.
@@ -73,6 +81,7 @@ Load [references/styles.md](references/styles.md) in Stage 2. Present the best-f
 | **Swiss Technical** | Matte chalk canvas, deep ink, hairline grids, tabular numerals, one sharp signal accent | Engineering RFCs, benchmarks, systems design |
 | **Studio Dark** | Deep matte dark canvas throughout, restrained elevation cards, one vivid accent, crisp UI replicas | Product walkthroughs and feature demos where the app UI is the star |
 | **Tactile Paper & Ink** | Warm ivory, espresso ink, terracotta and forest accents, generous whitespace | Strategy stories, design reviews, human-centered narratives |
+| **Cel-Shaded Tactile Studio** | Warm studio paper, matte ink-outlined 3D diorama characters, angled coral sketch callouts, one surreal chaos break | Narrative engineering stories, Three.js editorial videos combining 3D metaphors with real chat/chart artifacts |
 
 ## 4. Build by delivery format
 
@@ -80,6 +89,7 @@ After aligning on story, visual concept, and style, load the format reference yo
 
 - **Live interactive HTML presentation**: read [references/live-html-deck.md](references/live-html-deck.md) and start from [references/templates/live-deck-starter.html](references/templates/live-deck-starter.html).
 - **HyperFrames MP4 video**: read [references/hyperframes-video.md](references/hyperframes-video.md) and start from [references/templates/hyperframes-starter/index.html](references/templates/hyperframes-starter/index.html).
+- **Three.js editorial MP4 video**: read [references/threejs-editorial-video.md](references/threejs-editorial-video.md) (prototype in 30–40s first, then drive deterministic frame-stepped rendering from a single script module).
 
 ## 5. Verification gate before sharing
 
@@ -91,4 +101,5 @@ Check the real rendered output before presenting it:
 4. **Run format-specific checks**:
    - Live HTML deck: offline file load, forward/back/reload navigation, timer cancellation on rapid advance, `?still` and `prefers-reduced-motion`, 16:9 scaling at headless `1280x720` and `1600x900` (avoid commandeering the user's live fullscreen display).
    - HyperFrames video: `npx hyperframes check` (`ok: true`, zero warnings), keyframe inspection across every scene and mid-transition, and audio checks (mean `-16` to `-18 dB`, peak below `-0.2 dB`, clean fade-out, zero unintended dead air).
+   - Three.js editorial video: inspect a `2560x1440` contact board plus standalone full-res `1920x1080` PNGs of new typography/callout frames before encoding, run automated 30fps overlap/margin/browser-error checks, decode-verify every frame (`ffmpeg -v error -xerror`), verify audio loudness (`-16` to `-18 dBFS` mean, peak `< -0.5 dBTP`, `0` clipped samples, exact silent-sample count on any freeze), and keep prior version MP4s untouched.
 5. **Refine on feel with the user**: Share a preview or local URL, ask what feels too fast, too cluttered, or misaligned, and tighten before final delivery.
