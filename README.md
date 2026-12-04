@@ -2,11 +2,12 @@
 
 A Claude Code plugin for technical presentations and explainer videos that feel authored rather than generated.
 
-`/presentation-craft` guides the agent through a three-stage workflow:
+`/presentation-craft` separates four concerns cleanly so story, visual style, and rendering backend do not bleed into each other:
 
-1. **Agree the story**: audience, single takeaway, honest starting state, and real proof artifacts.
-2. **Design how to tell it**: pick one of six distinct visual styles and invent one or two novel visual moments (spatial metaphors, cel-shaded 3D dioramas, in-place artifact transformations, or live-workspace reveals).
-3. **Build and verify**: deliver a single self-contained offline 16:9 HTML deck, a deterministic 1920x1080 MP4 rendered locally with [HyperFrames](https://www.npmjs.com/package/hyperframes), or a deterministic Three.js editorial MP4 video rendered via Playwright + FFmpeg, then inspect resting, mid-transition, and full-res frames before sharing.
+1. **Story and dramaturgy**: beat sheet, tonal register (straight, deadpan/candid, or celebratory), reading-speed budgets, diegetic artifacts vs. margin notes, and takeaway hierarchy.
+2. **Look development**: six selectable visual styles proved on full-resolution style frames before animating.
+3. **Shared video production**: animatic/blocking pass, picture lock, relative-duration script modules, deterministic `f(frame)` rendering, audio spotting, and pre/post-encode QA gates.
+4. **Delivery backends**: offline 16:9 live HTML decks, local [HyperFrames](https://www.npmjs.com/package/hyperframes) 2D MP4 videos, or local Three.js 3D MP4 videos rendered via Playwright + FFmpeg.
 
 ## Install
 
@@ -26,17 +27,19 @@ To try it without installing, clone the repository and start Claude Code with
 
 ## What is included
 
-- `plugin/skills/presentation-craft/SKILL.md`: three-stage workflow, shared storytelling, comedic pacing, and visual craft rules, style picker, and verification gate.
-- `plugin/skills/presentation-craft/references/styles.md`: six selectable visual styles (**Contrast Reveal**, **Warm Editorial**, **Swiss Technical**, **Studio Dark**, **Tactile Paper & Ink**, and **Cel-Shaded Tactile Studio**) plus anti-slop rules.
-- `plugin/skills/presentation-craft/references/live-html-deck.md` and `references/templates/live-deck-starter.html`: offline single-file 16:9 presentation architecture, presenter keyboard controls (`→`/`Space`, `←`, `1`–`9`/`0`, `Home`/`End`, `F`, `N`, `B`, `?`, `Esc`), URL hash state, `?still`/`?flat` fallbacks, and headless verification checklist.
-- `plugin/skills/presentation-craft/references/hyperframes-video.md` and `references/templates/hyperframes-starter/`: multi-scene HyperFrames setup, intertitles and floating spotlight captions, box-clipped wipes, live DOM-measured canvas beams, FFmpeg music shaping, and an optional voiceover + SFX branch.
-- `plugin/skills/presentation-craft/references/threejs-editorial-video.md`: Three.js editorial MP4 video craft (`2–4 min`), 30–40s style prototyping, narrative & comedic pacing (deadpan chaos breaks, exact silent freeze, verbatim prompts with animated hand-drawn margin jokes, borderless hairline takeaways), deterministic `window.__seek(t)` Playwright + FFmpeg pipeline, beat-locked WAV audio synthesis, and pre/post-encode QA gates.
+- `plugin/skills/presentation-craft/SKILL.md`: four-stage workflow (`beat sheet` -> `style frames` -> `blocking/picture lock/build` -> `verification`), lookdev picker, and backend router.
+- `plugin/skills/presentation-craft/references/storytelling.md`: format-agnostic dramaturgy, beat sheets, tonal registers, diegetic vs. non-diegetic layers, margin notes, reading-speed budgets, and borderless takeaway layouts.
+- `plugin/skills/presentation-craft/references/styles.md`: six selectable lookdev styles (**Contrast Reveal**, **Warm Editorial**, **Swiss Technical**, **Studio Dark**, **Tactile Paper & Ink**, and **Cel-Shaded Tactile Studio**) plus anti-slop rules.
+- `plugin/skills/presentation-craft/references/video-production.md`: shared video pipeline across HyperFrames and Three.js (style frames, animatic, picture lock, relative-duration timelines, `f(frame)` determinism, audio spotting, and decode QA).
+- `plugin/skills/presentation-craft/references/live-html-deck.md` and `references/templates/live-deck-starter.html`: offline single-file 16:9 deck architecture, presenter keyboard controls, URL hash state, `?still`/`?flat` fallbacks, and headless verification checklist.
+- `plugin/skills/presentation-craft/references/hyperframes-video.md` and `references/templates/hyperframes-starter/`: HyperFrames multi-scene contract, GSAP clock determinism, box-clipped wipes, live DOM-measured canvas connectors, and FFmpeg music muxing.
+- `plugin/skills/presentation-craft/references/threejs-video.md`: Three.js deterministic `window.__seek(t)` stage contract, toon/lookdev compositing with DOM/SVG overlays, Playwright + FFmpeg frame-stepped capture, and WebGL/x264 QA.
 
 ## Requirements
 
 - **Live HTML decks**: any modern browser (zero runtime network dependencies).
 - **HyperFrames videos**: Node.js 22+ and FFmpeg (`npx hyperframes`).
-- **Three.js editorial videos**: Node.js 22+, Playwright (headless Chromium), and FFmpeg.
+- **Three.js videos**: Node.js 22+, Playwright (headless Chromium), and FFmpeg.
 
 ## Develop
 

@@ -130,21 +130,21 @@ Before applying any style, rule out default AI slide clichés:
 
 ## 6. Cel-Shaded Tactile Studio
 
-**Mood**: Playful, deadpan, tactile studio editorial. Matte ink-outlined 3D characters live on warm sunlit paper, alternating cleanly with authentic light-mode chat threads, real charts, and coral handwritten margin jokes.
+**Mood**: Graphic, tactile studio editorial. Matte toon-shaded, ink-outlined forms sit on warm sunlit paper, alternating cleanly with flat light-mode UI artifacts, real data charts, and optional handwritten margin notes.
 
-**When to use**: Narrative engineering stories (`2–4 min` Three.js editorial videos) where an expressive physical 3D metaphor makes a complex system change intuitive while keeping human artifacts sharp and funny.
+**When to use**: Narrative engineering stories and system-architecture walkthroughs (especially Three.js videos) where a physical 3D metaphor clarifies complex behavior while keeping typography and primary evidence crisp.
 
 **Palette**
-- Studio stage: warm paper `#f2efe9`, elevated card `#fbfaf7`, hairline `#d8d2c6`, primary ink `#15181c`, muted `#5b636e`.
-- Semantic character and ledger accents: warm gold `#f5a623`, coral `#e85d4a` (margin sketches, warnings, accents), cool blue `#0ea5e9` (new system / clean lane), mint `#10b981` (verified pass).
-- Optional single chaos break: deep plum `#1a1033` to warm magenta `#43143a` animated liquid-oil shader with violet `#8b5cf6` and lime `#84cc16` hazards, snapping strictly back to warm paper after a silent freeze.
+- Studio stage: warm paper `#f2efe9`, elevated surface `#fbfaf7`, hairline `#d8d2c6`, primary ink `#15181c`, muted `#5b636e`.
+- Semantic accents (assign by role, not decoration): warm gold `#f5a623`, coral `#e85d4a`, sky blue `#0ea5e9`, mint `#10b981`.
+- Optional high-contrast break: deep plum `#1a1033` to magenta `#43143a` dark surface reserved for a single dramatic escalation beat, snapping cleanly back to warm paper.
 
 **Typography**
-- Display headlines and intertitles: bold geometric sans (`Inter` or `Plus Jakarta Sans`, `700`–`800`, tight tracking `-0.03em`) with hand-drawn ink underlines on single key phrases.
-- Verbatim UI artifacts (DMs, monitoring charts): clean system sans + tabular monospace timestamps, rendered on uncluttered warm paper with the 3D scene hidden behind them.
-- Margin commentary: angled handwritten ink (`Bradley Hand` or equivalent) in coral `#e85d4a` paired with self-drawing curved sketch arrows.
+- Display headlines and intertitles: bold geometric sans (`Inter` or `Plus Jakarta Sans`, `700`-`800`, tight tracking `-0.03em`) with restrained hand-drawn ink underlines on single key phrases.
+- Primary artifacts (transcripts, charts, code): clean system sans + tabular monospace timestamps on uncluttered paper.
+- Optional margin notes: angled handwritten ink (`Bradley Hand` or equivalent) in a single signal accent (such as coral `#e85d4a`) tethered by thin curved sketch arrows.
 
 **Signature techniques**
-- Frame 3D metaphors on an elevated diorama camera (`~32°`) with crisp cel shading and `#15181c` inverted-hull ink outlines, zero dark-void neon bloom, and zero persistent HUD chrome.
-- Keep workarounds tactile: taped-on paper stickers (`TEMP FIX`, `HACK #3`) plus brief RGB chromatic split and scan-slice glitch bursts before escalating into chaos.
-- Close with a borderless hairline editorial ledger (`01`–`04` color-coded display numerals, hairline rules, generous outer margins) instead of heavy boxed cards.
+- In 3D scenes, use elevated diorama framing (`~30-35°`), `MeshToonMaterial` with a stepped `NearestFilter` gradient map, and inverted-hull ink outlines (`#15181c`) instead of dark-void neon bloom or glossy PBR lighting.
+- Keep resting scenes free of persistent HUD chrome so typography, artifacts, and any single visual pattern break own the frame cleanly.
+- Use borderless hairline typographic ledgers (large colored index numerals, hairline rules, generous outer margins) for multi-point proof or takeaway screens instead of bordered box grids.

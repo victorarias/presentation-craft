@@ -1,8 +1,8 @@
 {
   "name": "presentation-craft",
   "version": "0.1.0",
-  "description": "Adds the /presentation-craft skill for designing and building live interactive HTML decks and local HyperFrames demo or launch videos with selectable visual styles",
+  "description": "Adds the /presentation-craft skill for designing and building live interactive HTML decks and local 1080p MP4 videos (HyperFrames or Three.js) with separated storytelling, lookdev, and renderer layers",
   "author": { "name": "Victor Arias" },
   "license": "MIT",
-  "keywords": ["presentations", "slides", "html", "hyperframes", "video", "design"]
+  "keywords": ["presentations", "slides", "html", "hyperframes", "threejs", "video", "design"]
 }
