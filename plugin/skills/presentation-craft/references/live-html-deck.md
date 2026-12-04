@@ -37,20 +37,20 @@ Every live deck must support these interactions:
 
 ## Choreography that feels cinematic and smooth
 
-- **Split dramatic reveals across keypresses**: When an object appears and then flies across the stage to dock into a target, put the reveal on Beat N (holding cleanly at full readable size) and the flight + docking on Beat N+1. That puts timing in the speaker's hands instead of forcing awkward timed holds.
-- **Make extraction and docking feel physical**:
-  - When carving reusable pieces out of services, trace luminous seams around each boundary, gently lift the pieces, and leave dark recessed slots behind inside the original boxes so the viewer sees what stayed and what moved.
-  - When docking a new piece into an existing system, measure the exact projected target slot via live `getBoundingClientRect()` (divided by stage `--scale`), animate the flight cleanly into the slot, flash both piece and container in a matching color on contact, and settle both into a new unified color before connecting downstream consumers.
-- **Minimize crossing paths**: Order destination rows to mirror source positions so extracted cards glide directly into place rather than crossing over each other.
+- **Split dramatic reveals across keypresses**: When an object appears and then moves or docks into a target, put the reveal on Beat N (holding cleanly at readable size) and the flight/transformation on Beat N+1. That keeps pacing in the speaker's hands instead of trapping them in a long timed hold.
+- **Make structural extractions and docking legible**:
+  - When extracting shared modules out of existing components, show the seam or origin slot left behind so the viewer sees what stayed and what moved.
+  - When docking a new component into a target slot, compute the exact projected destination via live `getBoundingClientRect()` (divided by stage `--scale`) and give contact a clear color/state settlement before drawing downstream connections.
+- **Minimize crossing paths**: Order destination rows to mirror source positions so moving cards travel short, direct paths without tangling.
 - **Keep transitions smooth at native display density**:
-  - Separate 3D planes explicitly along `Z` (for example, floor at `-20px`, SVG connectors at `5px`, cards at `8px+`) so layers never z-fight or vanish on large high-DPI monitors.
-  - Animate independent properties (for example, use CSS `scale` for an entrance pop so it never collides with a `transform` transition that moves the card on the next beat).
-  - Avoid slapping `will-change: transform` onto every child node; excessive forced layer caching can cause boxes or SVG arrows to disappear in maximized Chrome windows.
-- **Keep text legible through theme shifts**: When interpolating a canvas from pure white to deep obsidian (over `1.0–3.2s` for cinematic pacing), keep label opacity at `1` and compute or switch label ink from the surface luminance so contrast stays at or above `4.5:1` on every intermediate frame.
-- **Authentic surfaces and crisp CLI moments**:
-  - Recreate familiar workspaces (spreadsheets, chat threads, browsers) with genuine visual fidelity while replacing real colleagues' names with fictional ones so process lessons stay about systems, not individuals.
-  - Stage terminal demos as a two-beat sequence: Beat A pulls back to show the diagram inside a browser on a desktop while a cursor clicks Terminal; Beat B zooms into the terminal, types the command, and shows real **colored** terminal output (clearly labeled `Recorded run` if not live).
-  - When handing off to a colleague's demo, keep the shared architecture visible and give the next speaker's component a lively, unmistakable visual cue (such as an eager little shake and hop).
+  - Separate CSS 3D planes explicitly along `Z` (for example, floor at `-20px`, SVG connectors at `5px`, cards at `8px+`) so layers never z-fight or vanish on high-DPI monitors.
+  - Animate independent properties (for example, use CSS `scale` for an entrance pop so it never collides with a `transform` transition that moves the element on the next beat).
+  - Avoid slapping `will-change: transform` onto every child node; excessive layer promotion can cause boxes or SVG arrows to disappear in maximized Chrome windows.
+- **Keep text legible through theme shifts**: When interpolating a canvas between light and dark states (`1.0-3.2s`), keep label opacity at `1` and compute or switch label ink directly from background luminance so contrast stays `>= 4.5:1` on every intermediate frame.
+- **Faithful workspace and CLI beats**:
+  - Recreate familiar tools (browsers, spreadsheets, chat threads, terminals) faithfully while anonymizing colleagues and private customer data.
+  - Stage CLI/demo moments cleanly (optionally pulling back to show context before zooming into colored terminal output, clearly marked `Recorded run` when not live).
+  - When handing off to another speaker's demo, keep the shared architecture visible and add a clear visual cue on the component they own.
 
 ## Automated browser verification checklist
 

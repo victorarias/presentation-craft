@@ -3,12 +3,12 @@
   "owner": {
     "name": "Victor Arias"
   },
-  "description": "presentation-craft: a Claude Code plugin for striking live HTML presentations and HyperFrames demo or launch videos",
+  "description": "presentation-craft: a Claude Code plugin for live HTML presentations and local 1080p MP4 videos (HyperFrames or Three.js)",
   "plugins": [
     {
       "name": "presentation-craft",
       "source": "./plugin",
-      "description": "Design and build live interactive HTML decks and local HyperFrames demo or launch videos with selectable visual styles"
+      "description": "Design and build live interactive HTML decks and local 1080p MP4 videos (HyperFrames or Three.js) with separated storytelling, lookdev, and renderer layers"
     }
   ]
 }
